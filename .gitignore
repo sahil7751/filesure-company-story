@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+Thumbs.db
+*.local
+*.tsbuildinfo
+.vite
+.vercel
+coverage
+.env
+.env.*
+!.env.example
